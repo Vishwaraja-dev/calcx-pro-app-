@@ -1,0 +1,6 @@
+{
+  "name": "CalcX Pro",
+  "description": "Premium, futuristic, responsive Multi-Mode Calculator with 10 modes including basic, scientific, engineering, statistics, financial, unit converter, advanced algebra, calculus, graph, and Gemini AI Math Solver.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
